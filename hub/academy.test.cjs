@@ -1,0 +1,4 @@
+'use strict';const test=require('node:test'),assert=require('node:assert/strict'),api=require('./academy-core.js');
+test('three courses, correct answers, feedback',()=>{assert.equal(api.courses.length,3);for(const c of api.courses){const r=api.evaluate(c.id,c.questions.map(q=>q.answer));assert.equal(r.passed,true);assert.equal(r.score,c.questions.length);assert.equal(r.feedback.length,c.questions.length);}});
+test('reject incomplete and sparse answers',()=>{assert.throws(()=>api.evaluate('cinema',[1]));assert.throws(()=>api.evaluate('cinema',Array(2)));assert.throws(()=>api.evaluate('cinema',[1,-1]));assert.throws(()=>api.evaluate('missing',[1,2]));});
+test('progress normalizes and preserves best attempt',()=>{assert.deepEqual(api.normalizeProgress({cinema:2,audio:9,unknown:2}),{cinema:2});assert.deepEqual(api.updateProgress({cinema:2},'cinema',{score:1}),{cinema:2});assert.throws(()=>api.updateProgress({},'code',{score:99}));});
