@@ -1,49 +1,174 @@
-<p align="center"><img src="assets/studio-niko-cover.svg" width="1200" alt="Studio Niko Design — cinéma, art interactif et intelligence artificielle" /></p>
+<p align="center">
+  <img src="assets/studio-niko-cover.svg" width="100%" alt="Studio Niko Design — cinéma, art interactif et intelligence artificielle" />
+</p>
 
-# Nicolas Julienne · Studio Niko Design
+<h1 align="center">Nicolas Julienne</h1>
+<p align="center"><strong>Réalisateur · Creative Technologist · Créateur d'expériences numériques</strong></p>
+<p align="center"><em>Cinéma / Intelligence artificielle / Mondes interactifs / Création sonore</em></p>
 
-**Réalisateur & creative technologist — cinéma, art numérique et ingénierie logicielle.**
+<p align="center">
+  <a href="https://nikoju1977.github.io/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
+  <a href="https://nikoju1977.github.io/hub/index.html"><strong>APPLICATIONS</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Nikoju1977?tab=repositories"><strong>GITHUB</strong></a> &nbsp;·&nbsp;
+  <a href="https://soundcloud.com/nicolas-julienne-670246252"><strong>MUSIQUE</strong></a>
+</p>
 
-Des histoires qui deviennent des outils. Je conçois des expériences interactives et des logiciels de création, avec une approche local-first lorsque possible, une attention aux ressources et des preuves techniques vérifiables.
+---
+
+## 01 / Vision
+
+**Des histoires qui deviennent des outils.**
+
+Studio Niko Design est mon laboratoire indépendant à la croisée du cinéma, de l'art numérique et de l'ingénierie logicielle. J'explore la façon dont le code, l'image, le son et l'intelligence artificielle peuvent donner naissance à de nouvelles expériences humaines.
+
+Mon approche : créer des outils utiles, accessibles et économes en ressources, en privilégiant l'exécution locale lorsque c'est pertinent et en documentant les limites réelles de chaque projet.
 
 *Independent filmmaker and creative technologist based in France, exploring real-time 3D, generative art, audio synthesis and AI-assisted development.*
 
-[Portfolio et catalogue](hub/index.html) · [Six projets signature](SIGNATURE.md) · [Études historiques](SHOWCASE.md) · [Pilotage](hub/pilotage.html) · [Qualité](QUALITY_EVIDENCE.md) · [Musique](https://soundcloud.com/nicolas-julienne-670246252)
+## 02 / Selected work
 
-## Six projets signature / Selected work
+Six univers, une même démarche : relier la recherche artistique à l'expérimentation technique.
 
-| Projet | Expérience et approche | Preuves |
-| --- | --- | --- |
-| [NIKO Earth Street](https://github.com/Nikoju1977/Niko-Earth-Street) | Exploration géographique 3D et simulation, dérivé de RAUS avec attribution | [Tests GitHub](https://github.com/Nikoju1977/Niko-Earth-Street/actions) |
-| [AutoCoder Pro](https://github.com/Nikoju1977/AutoCoder-Studio-Niko) | Atelier de développement et orchestration agentique locale optionnelle | [Tests GitHub](https://github.com/Nikoju1977/AutoCoder-Studio-Niko/actions) |
-| [SYMBIOSIS](https://github.com/Nikoju1977/Symbiosis) | Recherche artistique : matière, vivant, projection audiovisuelle | [Tests GitHub](https://github.com/Nikoju1977/Symbiosis/actions) |
-| [META-STUDIO PRO](https://github.com/Nikoju1977/ia-studio-cine) | Outils de création audiovisuelle et de préparation cinématographique | [Tests GitHub](https://github.com/Nikoju1977/ia-studio-cine/actions) |
-| [ACID GROOVE](https://github.com/Nikoju1977/Acid-groove-by-Niko) | Synthèse procédurale, arrangement et export audio | [Tests GitHub](https://github.com/Nikoju1977/Acid-groove-by-Niko/actions) |
-| [RON](https://github.com/Nikoju1977/Ron-) | Assistant multimodal, modèles locaux optionnels et frontières réseau explicites | [Tests GitHub](https://github.com/Nikoju1977/Ron-/actions) |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Les liens Actions donnent accès aux résultats par révision, pas à une certification de production. Les visuels de démonstration devront provenir des applications réelles.
+**01 — MONDES INTERACTIFS**
 
-## Compétences / Engineering & creative practice
+### [NIKO Earth Street](https://github.com/Nikoju1977/Niko-Earth-Street)
 
-- Cinéma : narration, préproduction, création d'images et workflows audiovisuels.
-- Création interactive : Canvas, Three.js, cartographie, interfaces Web et PWA.
-- Audio : Web Audio, DSP, synthèse, composition procédurale et formats PCM/MIDI.
-- Ingénierie : JavaScript, TypeScript, Python, tests de régression, sécurité et orchestration IA.
+Explorer le monde à travers une simulation géographique 3D : cartographie, terrain et expériences interactives. Projet dérivé de RAUS avec attribution.
 
-## Projets retenus, classés par thème
+[Code source](https://github.com/Nikoju1977/Niko-Earth-Street) · [Tests](https://github.com/Nikoju1977/Niko-Earth-Street/actions)
 
-**57 dépôts publics / 62 dépôts recensés** — inventaire GitHub du 2 décembre 2026, incluant des prototypes, des forks et un dépôt historique sans application. Les cinq dépôts privés ne sont pas détaillés.
+</td>
+<td width="50%" valign="top">
 
-[Catalogue complet](hub/catalog.json) · [Registre Studio Niko Core](studio-niko-core/registry.json) · [Documentation des applications](PROJECTS.md) · [Studio Niko Academy](hub/academy.html)
+**02 — INTELLIGENCE ARTIFICIELLE**
 
-## Qualité, responsabilité et sobriété
+### [AutoCoder Pro](https://github.com/Nikoju1977/AutoCoder-Studio-Niko)
 
-**Evidence before claims.** Tests reproductibles, limites explicites, dépendances et licences identifiées, préférence pour les architectures économes en ressources. Les projets publics ne sont pas tous open source ; leurs licences propres et les attributions amont s'appliquent. Les prototypes médicaux ou industriels ne sont pas certifiés.
+Atelier de développement assisté : édition, exécution de code, orchestration agentique et modèles locaux optionnels.
 
-[Preuves historiques](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Politique de sélection](CURATION.md) · [Catalogue éditorial historique](PORTFOLIO_HISTORY.md) · [Ancienne vitrine complète (archive Git)](https://github.com/Nikoju1977/Nikoju1977/blob/a36786e47f8c52bfe015ae6625d4372e61aaa9f2/README.md)
+[Application](https://autocoder-studio-niko.vercel.app/) · [Code](https://github.com/Nikoju1977/AutoCoder-Studio-Niko) · [Tests](https://github.com/Nikoju1977/AutoCoder-Studio-Niko/actions)
 
-## Collaboration
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Ouvert aux échanges autour du cinéma, de l'art numérique, des installations interactives et de la création d'outils logiciels. Pour un projet particulier, consulter son dépôt et ses canaux de contact. Les conditions de réutilisation sont propres à chaque projet.
+**03 — RECHERCHE ARTISTIQUE**
 
-*Open to creative collaborations, artistic research and reproducible technical feedback.*
+### [SYMBIOSIS](https://github.com/Nikoju1977/Symbiosis)
+
+*La mémoire du vivant.* Une recherche sur les relations entre matière, organismes, image générative et projection audiovisuelle.
+
+[Code source](https://github.com/Nikoju1977/Symbiosis) · [Tests](https://github.com/Nikoju1977/Symbiosis/actions)
+
+</td>
+<td width="50%" valign="top">
+
+**04 — CINÉMA & IMAGE**
+
+### [META-STUDIO PRO](https://github.com/Nikoju1977/ia-studio-cine)
+
+Un atelier numérique dédié à la préparation cinématographique, au storyboard et aux workflows de création audiovisuelle.
+
+[Application](https://nikoju1977.github.io/ia-studio-cine/) · [Code](https://github.com/Nikoju1977/ia-studio-cine) · [Tests](https://github.com/Nikoju1977/ia-studio-cine/actions)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**05 — MUSIQUE & SYNTHÈSE**
+
+### [ACID GROOVE by NIKO](https://github.com/Nikoju1977/Acid-groove-by-Niko)
+
+Un laboratoire de composition électronique procédurale : synthèse, structures rave, arrangements et export audio.
+
+[Code source](https://github.com/Nikoju1977/Acid-groove-by-Niko) · [Tests](https://github.com/Nikoju1977/Acid-groove-by-Niko/actions)
+
+</td>
+<td width="50%" valign="top">
+
+**06 — ASSISTANTS NUMÉRIQUES**
+
+### [RON](https://github.com/Nikoju1977/Ron-)
+
+Un assistant multimodal explorant les modèles locaux optionnels, les outils du quotidien et des frontières réseau explicites.
+
+[Application](https://nikoju1977.github.io/Ron-/) · [Code](https://github.com/Nikoju1977/Ron-) · [Tests](https://github.com/Nikoju1977/Ron-/actions)
+
+</td>
+</tr>
+</table>
+
+[Découvrir les six projets signature et leur documentation →](SIGNATURE.md)
+
+Les liens d'application sont ceux du catalogue ; leur disponibilité et leurs fonctions ne sont pas garanties en temps réel. Les liens Actions donnent accès aux résultats par révision, pas à une certification de production.
+
+## 03 / Un écosystème créatif
+
+| **57** | **12** | **6** |
+| :---: | :---: | :---: |
+| Dépôts au catalogue | Catégories éditoriales | Projets signature |
+
+<sub>Catalogue public du studio consulté le 2 décembre 2026 : prototypes, forks, outils et archives. L'inventaire précédent recense également cinq dépôts privés, non détaillés ici.</sub>
+
+| Domaine | Exploration |
+| :--- | :--- |
+| **Cinéma & arts numériques** | Image, narration, installations, 3D, création générative |
+| **IA & ingénierie logicielle** | Agents, automatisation, outils de développement, sécurité |
+| **Audio & musique** | Synthèse, DSP, composition procédurale, instruments virtuels |
+| **Cartographie & simulation** | Géodonnées, environnements interactifs, jeux |
+| **Applications & services** | PWA, outils pratiques, bien-être et services numériques |
+
+**[Explorer le catalogue complet](https://nikoju1977.github.io/hub/index.html)** · [Documentation des projets](PROJECTS.md) · [Registre Studio Niko Core](studio-niko-core/registry.json) · [Catalogue JSON](hub/catalog.json) · [Studio Niko Academy](hub/academy.html)
+
+## 04 / Creative & engineering practice
+
+| Création | Technologies et méthodes |
+| :--- | :--- |
+| Réalisation & image | Narration, préproduction, workflows audiovisuels |
+| Interaction & 3D | JavaScript, TypeScript, Canvas, Three.js, cartographie, PWA |
+| Audio & synthèse | Web Audio API, DSP, synthèse procédurale, PCM, MIDI |
+| Intelligence & logiciels | Python, orchestration IA, tests de régression, sécurité |
+
+## 05 / Design principles
+
+**01 · Sobriété** — privilégier les solutions simples, économes et les architectures local-first lorsque possible.
+
+**02 · Transparence** — documenter les dépendances, les licences, les attributions et les limites techniques.
+
+**03 · Qualité** — préférer des tests reproductibles aux promesses de performance non démontrées.
+
+Les projets publics ne sont pas tous open source ; leurs licences propres et les attributions amont s'appliquent. Les prototypes médicaux ou industriels ne sont pas certifiés.
+
+[Preuves qualité](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Pilotage](hub/pilotage.html) · [Politique de sélection](CURATION.md)
+
+<details>
+<summary>Archives et évolution du studio</summary>
+
+- [Études historiques](SHOWCASE.md)
+- [Catalogue éditorial historique](PORTFOLIO_HISTORY.md)
+- [Ancienne vitrine complète (archive Git)](https://github.com/Nikoju1977/Nikoju1977/blob/a36786e47f8c52bfe015ae6625d4372e61aaa9f2/README.md)
+
+</details>
+
+---
+
+<h2 align="center">06 / Let's create together</h2>
+
+<p align="center">Ouvert aux collaborations artistiques, cinématographiques et technologiques.<br/>
+Installations interactives · Recherche créative · Outils audiovisuels · Expériences numériques</p>
+
+<p align="center"><em>Open to creative collaborations, artistic research and reproducible technical feedback.</em></p>
+
+<p align="center">
+  <a href="https://github.com/Nikoju1977"><strong>GITHUB</strong></a> &nbsp;·&nbsp;
+  <a href="https://nikoju1977.github.io/"><strong>STUDIO NIKO DESIGN</strong></a> &nbsp;·&nbsp;
+  <a href="https://soundcloud.com/nicolas-julienne-670246252"><strong>SOUNDCLOUD</strong></a>
+</p>
+
+<p align="center"><sub>NICOLAS JULIENNE / INDEPENDENT CREATIVE LAB / FRANCE</sub></p>
