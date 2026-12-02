@@ -9,3 +9,8 @@
 .sn-bar :focus-visible,.sn-dialog :focus-visible{outline:3px solid var(--sn-focus);outline-offset:2px}.sn-enhanced .site-header{position:static}.sn-enhanced .top-nav{display:none}.sn-enhanced .header-inner{justify-content:space-between}.sn-enhanced[data-sn-density=compact] :is(.project,.panel,.metrics article,.module-link){padding:12px}.sn-enhanced[data-sn-density=compact] .grid{gap:8px}.sn-enhanced[data-sn-density=compact] .sn-item{padding:8px 12px}.sn-enhanced :is(.project,.panel,.module-link){transition:border-color .15s ease}
 @media(max-width:600px){.sn-caption{display:none}.sn-brand{margin-right:auto}.sn-bar{gap:5px}.sn-bar .sn-button{font-size:12px;padding:8px}.sn-bar-status:empty{display:none}.sn-enhanced .header-inner{gap:12px}.sn-enhanced .header-actions{gap:8px}}
 @media(prefers-reduced-motion:reduce){.sn-enhanced *, .sn-enhanced *::before,.sn-enhanced *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* Shared component geometry; theme colors remain user-selectable. */
+.sn-enhanced .sn-item,.sn-enhanced .sn-button{border-radius:var(--sn-radius,12px)}
+.sn-enhanced[data-sn-density=compact] .app-card{padding:14px;min-height:0}
+.sn-enhanced[data-sn-density=compact] .cards-grid{gap:8px}
