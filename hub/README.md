@@ -217,3 +217,7 @@ Sources relues après publication, empreintes SHA vérifiées ; aucun nouveau te
 ## NIKO 3D VIBES V3.1 — production (27 novembre 2026)
 
 [Ouvrir l'application](https://niko-3d-vibes.vercel.app/) ; [CI réussie](https://github.com/Nikoju1977/Niko-3D-VIBES/actions/runs/45938450383) ; commit `6e000eabb716deddbc6fdd0606bb9184228db17d`. Vercel READY et alias associés au commit exact ; CI GitHub réussie, Chromium sur deux viewports (10 modes, OBJ, arrêt, diagnostic Core). Page publique lue sans authentification ; caméra réelle, MediaPipe, MIDI, Blender et appareils physiques non validés. Les huit relevés Vercel/GitHub sont datés du 27 novembre, 5 SHA alignés au moment du relevé. Les autres preuves historiques restent distinctes.
+
+## Inventaire professionnel — 2 décembre 2026
+
+57 dépôts publics sur 62 recensés. NIKO Earth Street, ACID GROOVE et SYMBIOSIS ajoutés au catalogue, aux guides et au registre. Les cinq dépôts privés ne sont pas détaillés. Les anciens résultats restent historiques ; aucun nouveau contrôle de production n'est revendiqué.
