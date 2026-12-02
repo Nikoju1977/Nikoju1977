@@ -55,7 +55,7 @@ jobs:
       - name: Verify catalog, privacy and DOM bindings
         run: node hub/check.cjs
       - name: Evidence regression tests
-        run: node --test hub/evidence.test.cjs hub/quality.test.cjs hub/deployments.test.cjs hub/security.test.cjs hub/agents.test.cjs hub/devices.test.cjs hub/recovery.test.cjs hub/command.test.cjs hub/design.test.cjs hub/pwa.test.cjs
+        run: node --test hub/evidence.test.cjs hub/quality.test.cjs hub/deployments.test.cjs hub/security.test.cjs hub/agents.test.cjs hub/devices.test.cjs hub/recovery.test.cjs hub/command.test.cjs hub/design.test.cjs hub/pwa.test.cjs hub/academy.test.cjs
       - name: Weekly or manual HTTP audit
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: node hub/audit-links.cjs
