@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "date": "2026-11-27",
+  "date": "2026-12-02",
   "guides": [
+    {
+      "slug": "Acid-groove-by-Niko",
+      "title": "ACID GROOVE by NIKO",
+      "category": "Musique & Audio",
+      "description": "Composition procédurale rave, synthèse et arrangements, exports WAV 16/24 bits et MIDI.",
+      "steps": [
+        "Servir la racine du dépôt via un serveur HTTP local.",
+        "Choisir un style, un tempo et une graine.",
+        "Commencer par un export court WAV et vérifier le signal."
+      ],
+      "preparation": "Navigateur moderne, ressources CPU et mémoire adaptées à la durée du rendu.",
+      "caution": "Tests audio automatisés disponibles ; écoute, export long et MP3 non garantis.",
+      "troubleshooting": "Consulter le README et les workflows du dépôt ; vérifier les erreurs de console.",
+      "repoUrl": "https://github.com/Nikoju1977/Acid-groove-by-Niko",
+      "launchUrl": null
+    },
     {
       "slug": "aegis-earth-mobile",
       "title": "aegis-earth-mobile",
@@ -515,6 +531,22 @@
       "launchUrl": "https://niko-live-commander.vercel.app/"
     },
     {
+      "slug": "Niko-Earth-Street",
+      "title": "NIKO Earth Street",
+      "category": "Art & 3D",
+      "description": "Exploration 3D géographique, navigation, données cartographiques et module sismique USGS. Dérivé de RAUS avec attribution.",
+      "steps": [
+        "Consulter le README et les prérequis du frontend.",
+        "Ouvrir la démo annoncée, vérifier le chargement de la carte et les commandes.",
+        "Dans les réglages, consulter le flux Terre vivante et choisir un événement."
+      ],
+      "preparation": "Navigateur WebGL et connexion aux services cartographiques.",
+      "caution": "Disponibilité du déploiement au dernier commit et essais physiques non confirmés. Données USGS non destinées aux alertes.",
+      "troubleshooting": "Consulter le README et les workflows du dépôt ; vérifier les erreurs de console.",
+      "repoUrl": "https://github.com/Nikoju1977/Niko-Earth-Street",
+      "launchUrl": "https://nikoju1977.github.io/Niko-Earth-Street/"
+    },
+    {
       "slug": "niko-music-lab",
       "title": "Studio Niko Music Lab Pro",
       "category": "Musique & Audio",
@@ -783,6 +815,22 @@
       "troubleshooting": "En cas de page vide ou d'erreur : rechargez une fois, vérifiez la connexion et les permissions ; sur une PWA déjà installée, fermez-la puis rouvrez-la pour actualiser son cache. Consultez le dépôt GitHub si le problème persiste.",
       "repoUrl": "https://github.com/Nikoju1977/SCAN-BIOMEDICAL",
       "launchUrl": "https://nikoju1977.github.io/SCAN-BIOMEDICAL/"
+    },
+    {
+      "slug": "Symbiosis",
+      "title": "SYMBIOSIS — La mémoire du vivant",
+      "category": "Art & 3D",
+      "description": "Prototype artistique audiovisuel génératif, scènes et projection interactive, calcul local.",
+      "steps": [
+        "Servir la racine via un serveur HTTP local.",
+        "Explorer les scènes et activer volontairement le son.",
+        "Essayer le mode projection et le passage de chapitre."
+      ],
+      "preparation": "Navigateur moderne avec Canvas et Web Audio.",
+      "caution": "Prototype artistique, sans prétention de modèle biologique validé ni installation publique confirmée.",
+      "troubleshooting": "Consulter le README et les workflows du dépôt ; vérifier les erreurs de console.",
+      "repoUrl": "https://github.com/Nikoju1977/Symbiosis",
+      "launchUrl": null
     },
     {
       "slug": "tarot-de-niko",

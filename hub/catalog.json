@@ -1,5 +1,16 @@
 [
   {
+    "slug": "Acid-groove-by-Niko",
+    "name": "ACID GROOVE by NIKO",
+    "category": "Musique & Audio",
+    "description": "Composition procédurale rave, synthèse et arrangements, exports WAV 16/24 bits et MIDI.",
+    "repoUrl": "https://github.com/Nikoju1977/Acid-groove-by-Niko",
+    "demoUrl": null,
+    "featured": true,
+    "status": "source-only",
+    "requirements": "Navigateur moderne, ressources CPU et mémoire adaptées à la durée du rendu. Tests audio automatisés disponibles ; écoute, export long et MP3 non garantis."
+  },
+  {
     "slug": "aegis-earth-mobile",
     "name": "aegis-earth-mobile",
     "category": "Cartographie & Nature",
@@ -208,7 +219,7 @@
     "description": "Exposition Three.js, audio spatial, sauvegardes et publication optionnelle ; autorisations de stockage à revoir.",
     "repoUrl": "https://github.com/Nikoju1977/galerie-studio-niko",
     "demoUrl": "https://galerie-studio-niko.vercel.app",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "deployment": {
       "provider": "Vercel",
@@ -415,7 +426,7 @@
     "description": "NeuroMotion Engine V3.1 : vision gestuelle et corporelle MediaPipe, création 3D Canvas, audio/MIDI, caméra virtuelle et capture de mouvements.",
     "repoUrl": "https://github.com/Nikoju1977/Niko-3D-VIBES",
     "demoUrl": "https://niko-3d-vibes.vercel.app/",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "requirements": "HTTPS, connexion Internet au premier chargement MediaPipe. Vercel READY et alias associés au commit exact ; CI GitHub réussie, Chromium sur deux viewports (10 modes, OBJ, arrêt, diagnostic Core). Page publique lue sans authentification ; caméra réelle, MediaPipe, MIDI, Blender et appareils physiques non validés. Biomécanique expérimentale, non médicale.",
     "pageCheckedOn": "2026-11-27",
@@ -439,6 +450,17 @@
     "requirements": "Page HTTP 200 vérifiée le 22/11/2026. Aucune commande réelle de TikTok, OBS, platines Pioneer ou iRig ; aucune synchronisation entre téléphones. Parcours et compatibilité iPhone/Android non testés."
   },
   {
+    "slug": "Niko-Earth-Street",
+    "name": "NIKO Earth Street",
+    "category": "Art & 3D",
+    "description": "Exploration 3D géographique, navigation, données cartographiques et module sismique USGS. Dérivé de RAUS avec attribution.",
+    "repoUrl": "https://github.com/Nikoju1977/Niko-Earth-Street",
+    "demoUrl": "https://nikoju1977.github.io/Niko-Earth-Street/",
+    "featured": true,
+    "status": "source-only",
+    "requirements": "Navigateur WebGL et connexion aux services cartographiques. Disponibilité du déploiement au dernier commit et essais physiques non confirmés. Données USGS non destinées aux alertes."
+  },
+  {
     "slug": "niko-music-lab",
     "name": "Studio Niko Music Lab Pro",
     "category": "Musique & Audio",
@@ -456,7 +478,7 @@
     "description": "Restauration et super-résolution : Canvas, ONNX local, WebCodecs ; fidélité non garantie.",
     "repoUrl": "https://github.com/Nikoju1977/Niko-Ultravision",
     "demoUrl": "https://nikoju1977.github.io/Niko-Ultravision/",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "pageCheckedOn": "2026-11-04",
     "requirements": "Certaines améliorations IA nécessitent WebGPU/ONNX, des modèles adaptés et une mémoire suffisante."
@@ -468,7 +490,7 @@
     "description": "Assistant web : météo, Wikipédia, calculatrice, tâches locales et dictée. Moteur Python distinct.",
     "repoUrl": "https://github.com/Nikoju1977/Nikoassist",
     "demoUrl": "https://nikoassist-pwa.vercel.app/",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "deployment": {
       "provider": "Vercel",
@@ -649,6 +671,17 @@
     "requirements": "Aucun usage médical ; modèle, permissions et suivi à qualifier."
   },
   {
+    "slug": "Symbiosis",
+    "name": "SYMBIOSIS — La mémoire du vivant",
+    "category": "Art & 3D",
+    "description": "Prototype artistique audiovisuel génératif, scènes et projection interactive, calcul local.",
+    "repoUrl": "https://github.com/Nikoju1977/Symbiosis",
+    "demoUrl": null,
+    "featured": true,
+    "status": "source-only",
+    "requirements": "Navigateur moderne avec Canvas et Web Audio. Prototype artistique, sans prétention de modèle biologique validé ni installation publique confirmée."
+  },
+  {
     "slug": "tarot-de-niko",
     "name": "tarot-de-niko",
     "category": "Arts & Symbolique",
@@ -667,7 +700,7 @@
     "description": "Station 18 pistes, synthèse, patchbay, WAV/MP3, MIDI et arrangement.",
     "repoUrl": "https://github.com/Nikoju1977/the-lovestronautes-machine",
     "demoUrl": "https://nikoju1977.github.io/the-lovestronautes-machine/",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "pageCheckedOn": "2026-11-04"
   },
@@ -678,7 +711,7 @@
     "description": "Préproduction, documents, découpage, conducteur local et routage LLM.",
     "repoUrl": "https://github.com/Nikoju1977/Vision-IA",
     "demoUrl": "https://nikoju1977.github.io/Vision-IA/",
-    "featured": true,
+    "featured": false,
     "status": "page-responding",
     "pageCheckedOn": "2026-11-04",
     "requirements": "Documents non chiffrés par le coffre de clés ; extraits susceptibles d'être transmis."

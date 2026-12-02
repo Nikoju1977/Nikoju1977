@@ -1141,6 +1141,27 @@
         },
         "physicalDevicesVerified": false
       }
+    },
+    {
+      "repo": "Nikoju1977/Niko-Earth-Street",
+      "commit": "4b738f941134e3dac7e772c7a9ad396b7420750f",
+      "addedOn": "2026-12-02",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Acid-groove-by-Niko",
+      "commit": "57531ecf5046f621089a16731ffc3003fd57de2a",
+      "addedOn": "2026-12-02",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Symbiosis",
+      "commit": "090522eb52fbfc138329943ceac4723c542e2274",
+      "addedOn": "2026-12-02",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
     }
   ]
 }
