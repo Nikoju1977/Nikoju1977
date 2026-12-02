@@ -39,7 +39,9 @@ Six univers, une même démarche : relier la recherche artistique à l'expérime
 
 Explorer le monde à travers une simulation géographique 3D : cartographie, terrain et expériences interactives. Projet dérivé de RAUS avec attribution.
 
-[Code source](https://github.com/Nikoju1977/Niko-Earth-Street) · [Tests](https://github.com/Nikoju1977/Niko-Earth-Street/actions)
+[Démo Web](https://raus-photoreal-v6.vercel.app/) · [Code source](https://github.com/Nikoju1977/Niko-Earth-Street) · [Historique des tests](https://github.com/Nikoju1977/Niko-Earth-Street/actions)
+
+**Repère au 2 décembre 2026 :** la démo Web était sur `597c454` ([validation PWA](https://github.com/Nikoju1977/Niko-Earth-Street/actions/runs/46896851163)), une révision antérieure à `main`. Elle ne présente pas les ajouts natifs plus récents.
 
 </td>
 <td width="50%" valign="top">
@@ -50,7 +52,9 @@ Explorer le monde à travers une simulation géographique 3D : cartographie, ter
 
 Atelier de développement assisté : édition, exécution de code, orchestration agentique et modèles locaux optionnels.
 
-[Application](https://autocoder-studio-niko.vercel.app/) · [Code](https://github.com/Nikoju1977/AutoCoder-Studio-Niko) · [Tests](https://github.com/Nikoju1977/AutoCoder-Studio-Niko/actions)
+[Application](https://autocoder-studio-niko.vercel.app/) · [Code](https://github.com/Nikoju1977/AutoCoder-Studio-Niko) · [Historique des tests](https://github.com/Nikoju1977/AutoCoder-Studio-Niko/actions)
+
+**Repère au 2 décembre 2026 :** la révision déployée `28b80ff` correspondait à une [exécution réussie des tests](https://github.com/Nikoju1977/AutoCoder-Studio-Niko/actions/runs/46889635594). Aucun parcours authentifié n’a été vérifié en production.
 
 </td>
 </tr>
@@ -106,7 +110,7 @@ Un assistant multimodal explorant les modèles locaux optionnels, les outils du 
 
 [Découvrir les six projets signature et leur documentation →](SIGNATURE.md)
 
-Les liens d'application sont ceux du catalogue ; leur disponibilité et leurs fonctions ne sont pas garanties en temps réel. Les liens Actions donnent accès aux résultats par révision, pas à une certification de production.
+Une **démo** ouvre la version publiée, qui peut différer du **code source**. Les **tests** documentent une révision et un périmètre précis : ils ne constituent ni un suivi en temps réel ni une certification de production.
 
 ## 03 / Un écosystème créatif
 
