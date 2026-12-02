@@ -49,3 +49,29 @@
 .guide-modal-links a{border:1px solid #567985;color:#d5ebed;border-radius:5px;padding:12px 16px;font-size:11px;font-weight:700}
 .guide-modal-links a:last-child{background:#c1deda;color:#13252b}
 .guide-link{background:#1c2f3c!important;border-color:#597987!important;color:#c2e0e1!important}
+
+/* Studio Niko visual system v1 — editorial catalogue, adaptive density, no new assets. */
+:root{--sn-radius:12px;--sn-space:8px;--sn-control:44px}
+.grain{display:none}
+.site-header{backdrop-filter:none;background:var(--sn-bg,#08111d)}
+.hero-lead,.section-heading>p,.app-card p,.requirements p{color:var(--sn-muted,#b4c6d6)}
+.hero h1{letter-spacing:-.055em}
+.scene-chip{backdrop-filter:none}
+.orbit-two,.ron-orb{animation:none}
+.universe-tile{border-radius:var(--sn-radius)}
+.universe-tile:hover,.app-card:hover{transform:none}
+.app-card{border-radius:var(--sn-radius);background:var(--sn-panel,#102132);border-color:var(--sn-line,#355267);padding:clamp(16px,2vw,24px)}
+.app-card h3{line-height:1.28;color:var(--sn-text,#edf7ff)}
+.app-card p{font-size:13px;line-height:1.65}
+.app-category{color:var(--sn-accent,#80e4d9);font-size:10px}
+.card-state{position:static;align-self:center;max-width:50%;overflow-wrap:anywhere;line-height:1.4;font-size:10px;color:var(--sn-muted,#b4c6d6)}
+.card-top{flex-wrap:wrap}
+.favorite{flex:none;width:var(--sn-control);height:var(--sn-control)}
+.card-link,.filter-tab,.requirements summary{min-height:var(--sn-control)}
+.card-link{justify-content:center;text-align:center;border-radius:8px;white-space:normal}
+.card-link.primary{background:var(--sn-accent,#80e4d9);border-color:var(--sn-accent,#80e4d9);color:#091b23}
+.requirements summary{padding-block:10px}
+.diagnostic-panel,.ron-section,.workspace-shell{border-radius:var(--sn-radius)}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--sn-focus,#f0bd80);outline-offset:3px}
+@media(max-width:760px){.hero h1{font-size:clamp(40px,11vw,70px)}.card-state{display:block}.app-card h3{font-size:19px}.app-card p{font-size:13px}.select-wrap select,.search-field input{font-size:16px}.card-links{gap:6px;flex-direction:row}.card-link{flex:1 1 88px}}
+@media(max-width:420px){.hero h1{font-size:clamp(39px,12vw,53px)}.tile-title{font-size:clamp(19px,6vw,25px)}.app-card{min-height:0}.hero-note{white-space:normal}.brand{min-width:0}.header-inner{gap:8px}.header-actions{gap:6px}.wrap{width:calc(100% - 28px)}}
