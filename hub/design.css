@@ -9,3 +9,123 @@
 .sn-bar :focus-visible,.sn-dialog :focus-visible{outline:3px solid var(--sn-focus);outline-offset:2px}.sn-enhanced .site-header{position:static}.sn-enhanced .top-nav{display:none}.sn-enhanced .header-inner{justify-content:space-between}.sn-enhanced[data-sn-density=compact] :is(.project,.panel,.metrics article,.module-link){padding:12px}.sn-enhanced[data-sn-density=compact] .grid{gap:8px}.sn-enhanced[data-sn-density=compact] .sn-item{padding:8px 12px}.sn-enhanced :is(.project,.panel,.module-link){transition:border-color .15s ease}
 @media(max-width:600px){.sn-caption{display:none}.sn-brand{margin-right:auto}.sn-bar{gap:5px}.sn-bar .sn-button{font-size:12px;padding:8px}.sn-bar-status:empty{display:none}.sn-enhanced .header-inner{gap:12px}.sn-enhanced .header-actions{gap:8px}}
 @media(prefers-reduced-motion:reduce){.sn-enhanced *, .sn-enhanced *::before,.sn-enhanced *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+/* Studio Niko / CINEMATIC SYSTEM — local design tokens, no runtime dependency.
+   Open Props sizes: MIT, copyright (c) 2021 Adam Argyle. See ../DESIGN-SYSTEM.md. */
+:where(html) {
+  --size-000: -.5rem;
+  --size-00: -.25rem;
+  --size-1: .25rem;
+  --size-2: .5rem;
+  --size-3: 1rem;
+  --size-4: 1.25rem;
+  --size-5: 1.5rem;
+  --size-6: 1.75rem;
+  --size-7: 2rem;
+  --size-8: 3rem;
+  --size-9: 4rem;
+  --size-10: 5rem;
+  --size-11: 7.5rem;
+  --size-12: 10rem;
+  --size-13: 15rem;
+  --size-14: 20rem;
+  --size-15: 30rem;
+  --size-px-000: -8px;
+  --size-px-00: -4px;
+  --size-px-1: 4px;
+  --size-px-2: 8px;
+  --size-px-3: 16px;
+  --size-px-4: 20px;
+  --size-px-5: 24px;
+  --size-px-6: 28px;
+  --size-px-7: 32px;
+  --size-px-8: 48px;
+  --size-px-9: 64px;
+  --size-px-10: 80px;
+  --size-px-11: 120px;
+  --size-px-12: 160px;
+  --size-px-13: 240px;
+  --size-px-14: 320px;
+  --size-px-15: 480px;
+  --size-fluid-1: clamp(.5rem, 1vw, 1rem);
+  --size-fluid-2: clamp(1rem, 2vw, 1.5rem);
+  --size-fluid-3: clamp(1.5rem, 3vw, 2rem);
+  --size-fluid-4: clamp(2rem, 4vw, 3rem);
+  --size-fluid-5: clamp(4rem, 5vw, 5rem);
+  --size-fluid-6: clamp(5rem, 7vw, 7.5rem);
+  --size-fluid-7: clamp(7.5rem, 10vw, 10rem);
+  --size-fluid-8: clamp(10rem, 20vw, 15rem);
+  --size-fluid-9: clamp(15rem, 30vw, 20rem);
+  --size-fluid-10: clamp(20rem, 40vw, 30rem);
+  --size-content-1: 20ch;
+  --size-content-2: 45ch;
+  --size-content-3: 60ch;
+  --size-header-1: 20ch;
+  --size-header-2: 25ch;
+  --size-header-3: 35ch;
+  --size-xxs: 240px;
+  --size-xs: 360px;
+  --size-sm: 480px;
+  --size-md: 768px;
+  --size-lg: 1024px;
+  --size-xl: 1440px;
+  --size-xxl: 1920px;
+  --size-relative-000: -.5ch;
+  --size-relative-00: -.25ch;
+  --size-relative-1: .25ch;
+  --size-relative-2: .5ch;
+  --size-relative-3: 1ch;
+  --size-relative-4: 1.25ch;
+  --size-relative-5: 1.5ch;
+  --size-relative-6: 1.75ch;
+  --size-relative-7: 2ch;
+  --size-relative-8: 3ch;
+  --size-relative-9: 4ch;
+  --size-relative-10: 5ch;
+  --size-relative-11: 7.5ch;
+  --size-relative-12: 10ch;
+  --size-relative-13: 15ch;
+  --size-relative-14: 20ch;
+  --size-relative-15: 30ch;
+}
+
+:root {
+ --sn-bg:#07131c;--sn-panel:#10232e;--sn-line:#345261;--sn-text:#f2f7f7;--sn-muted:#adbec7;--sn-accent:#80e4d9;--sn-focus:#e9bf7b;
+ --sn-gold:#e9bf7b;--sn-radius:16px;--sn-shadow:0 12px 32px #0003;
+}
+body {font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.sn-enhanced {--gold:var(--sn-gold);--bg:var(--sn-bg);--line:var(--sn-line)}
+.sn-enhanced :is(.hero h1,.section-heading h2,.ron-content h2,.about-inner h2) {letter-spacing:-.055em;font-weight:650}
+.sn-enhanced .wrap {width:min(1280px,calc(100% - 2*var(--size-fluid-2)))}
+.sn-enhanced .sn-bar {background:var(--sn-bg);gap:var(--size-2);border-bottom-color:var(--sn-line)}
+.sn-enhanced .header-inner {height:auto;min-height:72px;flex-wrap:wrap;padding-block:var(--size-3)}
+.sn-enhanced .header-actions {flex-wrap:wrap;min-width:0}
+.sn-enhanced .hero {min-height:560px;gap:var(--size-fluid-3)}
+.sn-enhanced .hero-copy {min-width:0}
+.sn-enhanced .hero-scene {border-radius:24px;isolation:isolate}
+.sn-enhanced .hero-buttons {gap:var(--size-2)}
+.sn-enhanced .btn {border-radius:10px;min-height:48px;line-height:1.35}
+.sn-enhanced .hero-buttons .btn-primary:first-child {background:var(--sn-panel);color:var(--sn-text);border:1px solid var(--sn-line)}
+.sn-enhanced .btn-primary {background:var(--sn-gold);color:#07131c}
+.sn-enhanced .btn-primary:hover {background:#f3d9ae}
+.sn-enhanced .btn-outline {border-color:var(--sn-line)}
+.sn-enhanced :is(.project,.panel,.module-link,.app-card,.workspace-shell,.universe-tile,.diagnostic-panel) {border-radius:var(--sn-radius)}
+.sn-enhanced :is(.project,.panel,.module-link,.app-card,.workspace-shell,.diagnostic-panel) {border-color:var(--sn-line);box-shadow:var(--sn-shadow)}
+.sn-enhanced .universe-tile {overflow:hidden;min-width:0;text-align:left}
+.sn-enhanced .tile-symbol svg {width:clamp(32px,5vw,58px);height:auto;display:block;stroke-width:1.35}
+.sn-enhanced .sn-button,.sn-enhanced .sn-item,.sn-enhanced .sn-dialog select,.sn-enhanced .sn-search {border-radius:10px}
+.sn-enhanced :is(button,a,input,select,textarea):focus-visible {outline:3px solid var(--sn-focus);outline-offset:3px}
+.sn-enhanced :is(.section-heading,.toolbar,.hero-buttons,.filter-strip) {min-width:0}
+.sn-enhanced .grain {display:none}
+@media (max-width:760px) {
+ .sn-enhanced .hero {grid-template-columns:1fr;min-height:auto;padding-block:var(--size-7)}
+ .sn-enhanced .hero h1 {font-size:clamp(44px,11vw,68px)}
+ .sn-enhanced .hero-buttons .btn {flex:1 1 190px;white-space:normal}
+ .sn-enhanced .eyebrow {white-space:normal;flex-wrap:wrap}
+ .sn-enhanced .header-inner {gap:12px}
+ .sn-enhanced .header-actions {max-width:100%}
+}
+@media(prefers-reduced-motion:reduce) {
+ .sn-enhanced *, .sn-enhanced *::before,.sn-enhanced *::after {animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

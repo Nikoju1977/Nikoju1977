@@ -33,7 +33,7 @@ Six univers, une même démarche : relier la recherche artistique à l'expérime
 <tr>
 <td width="50%" valign="top">
 
-**01 — MONDES INTERACTIFS**
+<img src="assets/signature-01.svg" alt="NIKO Earth Street — MONDES INTERACTIFS" width="100%" />
 
 ### [NIKO Earth Street](https://github.com/Nikoju1977/Niko-Earth-Street)
 
@@ -44,7 +44,7 @@ Explorer le monde à travers une simulation géographique 3D : cartographie, ter
 </td>
 <td width="50%" valign="top">
 
-**02 — INTELLIGENCE ARTIFICIELLE**
+<img src="assets/signature-02.svg" alt="AutoCoder Pro — INTELLIGENCE ARTIFICIELLE" width="100%" />
 
 ### [AutoCoder Pro](https://github.com/Nikoju1977/AutoCoder-Studio-Niko)
 
@@ -57,7 +57,7 @@ Atelier de développement assisté : édition, exécution de code, orchestration
 <tr>
 <td width="50%" valign="top">
 
-**03 — RECHERCHE ARTISTIQUE**
+<img src="assets/signature-03.svg" alt="SYMBIOSIS — RECHERCHE ARTISTIQUE" width="100%" />
 
 ### [SYMBIOSIS](https://github.com/Nikoju1977/Symbiosis)
 
@@ -68,7 +68,7 @@ Atelier de développement assisté : édition, exécution de code, orchestration
 </td>
 <td width="50%" valign="top">
 
-**04 — CINÉMA & IMAGE**
+<img src="assets/signature-04.svg" alt="META-STUDIO PRO — CINÉMA & IMAGE" width="100%" />
 
 ### [META-STUDIO PRO](https://github.com/Nikoju1977/ia-studio-cine)
 
@@ -81,7 +81,7 @@ Un atelier numérique dédié à la préparation cinématographique, au storyboa
 <tr>
 <td width="50%" valign="top">
 
-**05 — MUSIQUE & SYNTHÈSE**
+<img src="assets/signature-05.svg" alt="ACID GROOVE by NIKO — MUSIQUE & SYNTHÈSE" width="100%" />
 
 ### [ACID GROOVE by NIKO](https://github.com/Nikoju1977/Acid-groove-by-Niko)
 
@@ -92,7 +92,7 @@ Un laboratoire de composition électronique procédurale : synthèse, structures
 </td>
 <td width="50%" valign="top">
 
-**06 — ASSISTANTS NUMÉRIQUES**
+<img src="assets/signature-06.svg" alt="RON — ASSISTANTS NUMÉRIQUES" width="100%" />
 
 ### [RON](https://github.com/Nikoju1977/Ron-)
 
@@ -145,7 +145,7 @@ Les liens d'application sont ceux du catalogue ; leur disponibilité et leurs fo
 
 Les projets publics ne sont pas tous open source ; leurs licences propres et les attributions amont s'appliquent. Les prototypes médicaux ou industriels ne sont pas certifiés.
 
-[Preuves qualité](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Pilotage](hub/pilotage.html) · [Politique de sélection](CURATION.md)
+[Charte graphique](DESIGN-SYSTEM.md) · [Preuves qualité](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Pilotage](hub/pilotage.html) · [Politique de sélection](CURATION.md)
 
 <details>
 <summary>Archives et évolution du studio</summary>
