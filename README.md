@@ -8,7 +8,7 @@ Des histoires qui deviennent des outils. Je conçois des expériences interactiv
 
 *Independent filmmaker and creative technologist based in France, exploring real-time 3D, generative art, audio synthesis and AI-assisted development.*
 
-[Portfolio et catalogue](hub/index.html) · [Études de projets](SHOWCASE.md) · [Pilotage](hub/pilotage.html) · [Qualité](QUALITY_EVIDENCE.md) · [Musique](https://soundcloud.com/nicolas-julienne-670246252)
+[Portfolio et catalogue](hub/index.html) · [Six projets signature](SIGNATURE.md) · [Études historiques](SHOWCASE.md) · [Pilotage](hub/pilotage.html) · [Qualité](QUALITY_EVIDENCE.md) · [Musique](https://soundcloud.com/nicolas-julienne-670246252)
 
 ## Six projets signature / Selected work
 
@@ -40,7 +40,7 @@ Les liens Actions donnent accès aux résultats par révision, pas à une certif
 
 **Evidence before claims.** Tests reproductibles, limites explicites, dépendances et licences identifiées, préférence pour les architectures économes en ressources. Les projets publics ne sont pas tous open source ; leurs licences propres et les attributions amont s'appliquent. Les prototypes médicaux ou industriels ne sont pas certifiés.
 
-[Preuves historiques](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Ancienne vitrine complète (archive Git)](https://github.com/Nikoju1977/Nikoju1977/blob/a36786e47f8c52bfe015ae6625d4372e61aaa9f2/README.md)
+[Preuves historiques](QUALITY_EVIDENCE.md) · [Plan qualité](QUALITY_ROADMAP.md) · [Règles de publication](AGENTS.md) · [Politique de sélection](CURATION.md) · [Catalogue éditorial historique](PORTFOLIO_HISTORY.md) · [Ancienne vitrine complète (archive Git)](https://github.com/Nikoju1977/Nikoju1977/blob/a36786e47f8c52bfe015ae6625d4372e61aaa9f2/README.md)
 
 ## Collaboration
 

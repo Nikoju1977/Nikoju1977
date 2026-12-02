@@ -4,10 +4,13 @@
 from collections import Counter
 from pathlib import Path
 import re
+import json
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-README = ROOT / "README.md"
+README = ROOT / "PORTFOLIO_HISTORY.md"
+PROFILE = ROOT / "README.md"
+SIGNATURE_NEW = ROOT / "SIGNATURE.md"
 ROADMAP = ROOT / "QUALITY_ROADMAP.md"
 CURATION = ROOT / "CURATION.md"
 PROJECTS = ROOT / "PROJECTS.md"
@@ -134,11 +137,41 @@ def main() -> int:
 
 
 
+    # Les contrôles historiques ci-dessus restent inchangés. La nouvelle vitrine
+    # utilise une sélection distincte et un inventaire public complet.
+    profile = PROFILE.read_text(encoding="utf-8")
+    new_studies = SIGNATURE_NEW.read_text(encoding="utf-8")
+    current_signatures = ["Niko-Earth-Street","AutoCoder-Studio-Niko","Symbiosis","ia-studio-cine","Acid-groove-by-Niko","Ron-"]
+    if not all(link in profile for link in ("(SIGNATURE.md)", "(PORTFOLIO_HISTORY.md)", "(CURATION.md)", "(PROJECTS.md)", "(QUALITY_ROADMAP.md)", "(hub/catalog.json)", "(studio-niko-core/registry.json)")):
+        errors.append("Navigation de la vitrine professionnelle incomplète.")
+    if new_studies.count("## 0") != len(current_signatures):
+        errors.append("Six nouvelles études numérotées attendues.")
+    for name in current_signatures:
+        url = f"https://github.com/Nikoju1977/{name}"
+        if f"]({url})" not in profile or f"]({url})" not in new_studies or f"]({url}/actions)" not in new_studies:
+            errors.append(f"Projet signature actuel incomplet : {name}.")
+    registry = json.loads((ROOT / "studio-niko-core/registry.json").read_text(encoding="utf-8"))
+    catalog_new = json.loads((ROOT / "hub/catalog.json").read_text(encoding="utf-8"))
+    registry_names = {r["name"] for r in registry["repositories"]}
+    catalog_names = {r["repoUrl"].rsplit("/", 1)[-1] for r in catalog_new}
+    if registry_names != catalog_names or len(registry_names) != registry["public_repositories"] or len(catalog_new) != len(registry_names):
+        errors.append("Inventaire public incohérent.")
+    if set(current_signatures) != {r["slug"] for r in catalog_new if r["featured"]}:
+        errors.append("Sélection signature et catalogue différents.")
+    if not all(r["visibility"] == "public" for r in registry["repositories"]):
+        errors.append("Dépôt non public présent dans le registre.")
+    if str(registry["public_repositories"]) + " dépôts publics" not in profile:
+        errors.append("Compteur de la vitrine obsolète.")
+    if 'src="assets/studio-niko-cover.svg"' not in profile:
+        errors.append("Bannière absente de la vitrine actuelle.")
+    if "l-ultime-confrontation" in profile or "le-s-raphin-livre" in profile:
+        errors.append("Projet écarté ou privé dans la vitrine actuelle.")
+
     if errors:
         for error in errors:
             print(f"ERREUR : {error}", file=sys.stderr)
         return 1
-    print("OK : 9 thèmes repliables, 39 projets sélectionnés, 43 descriptions et 6 études.")
+    print("OK : archive historique intacte, six signatures actuelles et inventaire public cohérent.")
     return 0
 
 
