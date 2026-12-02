@@ -5,10 +5,17 @@
     "category": "Musique & Audio",
     "description": "Composition procédurale rave, synthèse et arrangements, exports WAV 16/24 bits et MIDI.",
     "repoUrl": "https://github.com/Nikoju1977/Acid-groove-by-Niko",
-    "demoUrl": null,
+    "demoUrl": "https://acid-groove-by-niko.vercel.app/",
     "featured": true,
-    "status": "source-only",
-    "requirements": "Navigateur moderne, ressources CPU et mémoire adaptées à la durée du rendu. Tests audio automatisés disponibles ; écoute, export long et MP3 non garantis."
+    "status": "page-responding",
+    "requirements": "Page HTTP 200 observée le 02/12/2026 ; alias de production Vercel au commit fdb91c3. Navigateur moderne avec Web Audio. Tests audio automatisés réussis ; écoute, export long et MP3 non garantis.",
+    "pageCheckedOn": "2026-12-02",
+    "deployment": {
+      "provider": "Vercel",
+      "state": "READY",
+      "access": "public",
+      "project": "acid-groove-by-niko"
+    }
   },
   {
     "slug": "aegis-earth-mobile",
@@ -50,19 +57,19 @@
     "slug": "AutoCoder-Studio-Niko",
     "name": "AutoCoder — Studio Niko",
     "category": "Intelligence & Agents",
-    "description": "Éditeur PWA avec génération de modèles locaux, exécution Python Pyodide, aperçu HTML isolé et export JSON. IA serveur facultative non configurée.",
+    "description": "Éditeur PWA avec modèles locaux, exécution Python Pyodide, aperçu HTML isolé, export JSON et mode serveur optionnel.",
     "repoUrl": "https://github.com/Nikoju1977/AutoCoder-Studio-Niko",
     "demoUrl": "https://autocoder-studio-niko.vercel.app/",
     "featured": true,
     "status": "page-responding",
-    "pageCheckedOn": "2026-11-22",
+    "pageCheckedOn": "2026-12-02",
     "deployment": {
       "provider": "Vercel",
       "state": "READY",
       "access": "public",
       "project": "autocoder-studio-niko"
     },
-    "requirements": "Page HTTP 200 vérifiée le 22/11/2026. Le mode local repose sur des modèles prédéfinis sans IA ; Pyodide charge un CDN au premier lancement. Mode IA serveur non configuré. Tests réels sur iPhone/Android à réaliser."
+    "requirements": "Page HTTP 200 observée le 02/12/2026 ; alias de production Vercel au commit 28b80ff. Le statut du serveur signale Agnes configuré. Aucune nouvelle mission cloud authentifiée ni exécution des douze rôles n’a été vérifiée. Le premier lancement de Pyodide demande une connexion."
   },
   {
     "slug": "AutoEntrepreneur-1M",
@@ -455,10 +462,17 @@
     "category": "Art & 3D",
     "description": "Exploration 3D géographique, navigation, données cartographiques et module sismique USGS. Dérivé de RAUS avec attribution.",
     "repoUrl": "https://github.com/Nikoju1977/Niko-Earth-Street",
-    "demoUrl": "https://nikoju1977.github.io/Niko-Earth-Street/",
+    "demoUrl": "https://raus-photoreal-v6.vercel.app/",
     "featured": true,
-    "status": "source-only",
-    "requirements": "Navigateur WebGL et connexion aux services cartographiques. Disponibilité du déploiement au dernier commit et essais physiques non confirmés. Données USGS non destinées aux alertes."
+    "status": "page-responding",
+    "requirements": "Page HTTP 200 observée le 02/12/2026 ; alias de production Vercel au commit 597c454. Navigateur WebGL et connexion aux services cartographiques. La version publique précède le code Godot fusionné ; le pilote natif et la PR #23 ne sont pas déployés sur ce site. Les données USGS ne constituent pas une alerte.",
+    "pageCheckedOn": "2026-12-02",
+    "deployment": {
+      "provider": "Vercel",
+      "state": "READY",
+      "access": "public",
+      "project": "raus-photoreal-v6"
+    }
   },
   {
     "slug": "niko-music-lab",
@@ -466,10 +480,17 @@
     "category": "Musique & Audio",
     "description": "Laboratoire musical et synthétiseurs EBM dans le navigateur.",
     "repoUrl": "https://github.com/Nikoju1977/niko-music-lab",
-    "demoUrl": null,
+    "demoUrl": "https://niko-music-lab.vercel.app/",
     "featured": false,
-    "status": "source-only",
-    "requirements": "Web Audio et navigateur compatible. Le déploiement et la production sonore ne sont pas vérifiés pour cet inventaire."
+    "status": "page-responding",
+    "requirements": "Page HTTP 200 observée le 02/12/2026 ; alias de production Vercel au commit f986e5d. Navigateur avec Web Audio. Le contrôle statique ne certifie ni la production sonore ni les exports.",
+    "pageCheckedOn": "2026-12-02",
+    "deployment": {
+      "provider": "Vercel",
+      "state": "READY",
+      "access": "public",
+      "project": "niko-music-lab"
+    }
   },
   {
     "slug": "Niko-Ultravision",
