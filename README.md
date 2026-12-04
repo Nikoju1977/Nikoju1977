@@ -7,8 +7,8 @@
 <p align="center"><em>Cinéma / Intelligence artificielle / Mondes interactifs / Création sonore</em></p>
 
 <p align="center">
-  <a href="https://nikoju1977.github.io/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
-  <a href="https://nikoju1977.github.io/hub/index.html"><strong>APPLICATIONS</strong></a> &nbsp;·&nbsp;
+  <a href="https://studio-niko-portail.vercel.app/"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
+  <a href="https://studio-niko-hub.vercel.app/"><strong>APPLICATIONS</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/Nikoju1977?tab=repositories"><strong>GITHUB</strong></a> &nbsp;·&nbsp;
   <a href="https://soundcloud.com/nicolas-julienne-670246252"><strong>MUSIQUE</strong></a>
 </p>
@@ -124,7 +124,7 @@ Les liens d'application sont ceux du catalogue ; leur disponibilité et leurs fo
 | **Cartographie & simulation** | Géodonnées, environnements interactifs, jeux |
 | **Applications & services** | PWA, outils pratiques, bien-être et services numériques |
 
-**[Explorer le catalogue complet](https://nikoju1977.github.io/hub/index.html)** · [Documentation des projets](PROJECTS.md) · [Registre Studio Niko Core](studio-niko-core/registry.json) · [Catalogue JSON](hub/catalog.json) · [Studio Niko Academy](hub/academy.html)
+**[Explorer le catalogue complet](https://studio-niko-hub.vercel.app/)** · [Documentation des projets](PROJECTS.md) · [Registre Studio Niko Core](studio-niko-core/registry.json) · [Catalogue JSON](hub/catalog.json) · [Studio Niko Academy](hub/academy.html)
 
 ## 04 / Creative & engineering practice
 
@@ -167,7 +167,7 @@ Installations interactives · Recherche créative · Outils audiovisuels · Exp�
 
 <p align="center">
   <a href="https://github.com/Nikoju1977"><strong>GITHUB</strong></a> &nbsp;·&nbsp;
-  <a href="https://nikoju1977.github.io/"><strong>STUDIO NIKO DESIGN</strong></a> &nbsp;·&nbsp;
+  <a href="https://studio-niko-portail.vercel.app/"><strong>STUDIO NIKO DESIGN</strong></a> &nbsp;·&nbsp;
   <a href="https://soundcloud.com/nicolas-julienne-670246252"><strong>SOUNDCLOUD</strong></a>
 </p>
 
