@@ -1,11 +1,11 @@
 {
   "schema_version": "1.1",
-  "as_of": "2026-12-02",
-  "source": "GitHub connector list_repositories(owner), 2026-12-02",
+  "as_of": "2026-12-17",
+  "source": "GitHub connector list_repositories(owner), 2026-12-17; qualification evidence is tied to individual revisions",
   "public_only": true,
-  "total_repositories": 62,
-  "public_repositories": 57,
-  "private_repositories_omitted": 5,
+  "total_repositories": 66,
+  "public_repositories": 60,
+  "private_repositories_omitted": 6,
   "notice": "Public registry intentionally excludes private repository names. Integration records describe committed code, not production health or real-device validation.",
   "canonical_core": "Nikoju1977/Nikoju1977/studio-niko-core/v0.1.0/core.js",
   "repositories": [
@@ -146,7 +146,21 @@
       "core_integration": "not_started",
       "deployment": "not_verified_for_this_batch",
       "runtime": "not_verified_for_this_batch",
-      "visibility": "public"
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "05fc57e408c7ac007092c04198a34cbc5d1822eb",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49948757710,
+            "state": "success"
+          }
+        ],
+        "scope": "Journal WebCrypto avec données synthétiques ; aucune validation clinique.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "Cosmo-citrouille",
@@ -260,7 +274,25 @@
       "recovery_document": "SAUVEGARDE_MEDIA.md",
       "phase_b_status": "committed_partial",
       "phase_b_scope": "Archives média et audio, reprise locale codées. Génération et rendu réel non vérifiés.",
-      "phase_b_document": "SAUVEGARDE_MEDIA.md"
+      "phase_b_document": "SAUVEGARDE_MEDIA.md",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "cb821844bc2d4ec540f82175853bdcdfa73eb75f",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49949326198,
+            "state": "success"
+          },
+          {
+            "id": 49949326068,
+            "state": "success"
+          }
+        ],
+        "scope": "Rendu WebM 720p VP9/Opus, décodage vidéo et audio réels ; génération distante non qualifiée.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "jarvisdiabete",
@@ -327,7 +359,21 @@
       "core_integration": "not_started",
       "deployment": "not_verified_for_this_batch",
       "runtime": "not_verified_for_this_batch",
-      "visibility": "public"
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "94bbd9141e5ee0ffac6a6d89a692d7ea0b488fd8",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49949907883,
+            "state": "success"
+          }
+        ],
+        "scope": "Validation des réponses oracle et régression hors ligne.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "les-annales-akashiques",
@@ -387,7 +433,25 @@
       "core_integration": "not_started",
       "deployment": "not_verified_for_this_batch",
       "runtime": "not_verified_for_this_batch",
-      "visibility": "public"
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "a1dfaa2dcb1b5b3fd3e2cb4a39dbd6889a8835a0",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49951311618,
+            "state": "success"
+          },
+          {
+            "id": 49951311720,
+            "state": "success"
+          }
+        ],
+        "scope": "Capture WAV réelle dans Chromium, PCM stéréo, restauration des paramètres.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "Neural-Art-mars-2026",
@@ -451,6 +515,30 @@
       "phase_b_scope": "Restauration JSON avec validation/confirmation et conducteur local testé en Chromium CI. Contrôle effectif de TikTok/OBS absent ; appareils physiques non vérifiés."
     },
     {
+      "name": "Niko-cut-pro",
+      "full_name": "Nikoju1977/Niko-cut-pro",
+      "domain": "cinema",
+      "priority": "P0",
+      "core_integration": "not_started",
+      "deployment": "not_verified_for_this_batch",
+      "runtime": "not_verified_for_this_batch",
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "88f5821fd066d78624f62f7d716aa32d8c2c6fef",
+        "ref": "main",
+        "state": "build_success",
+        "runs": [
+          {
+            "id": 49948258216,
+            "state": "success"
+          }
+        ],
+        "scope": "Compilation APK debug ; installation physique non vérifiée.",
+        "physical_devices_verified": false
+      }
+    },
+    {
       "name": "Niko-Earth-Street",
       "full_name": "Nikoju1977/Niko-Earth-Street",
       "domain": "visual-arts",
@@ -458,7 +546,53 @@
       "core_integration": "not_started",
       "deployment": "not_verified_for_this_batch",
       "runtime": "not_verified_for_this_batch",
-      "visibility": "public"
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "997dd2f4bf822f448a7dc82043cd40813394e642",
+        "ref": "pull/33",
+        "state": "candidate_ci_success",
+        "runs": [
+          {
+            "id": 50050992069,
+            "state": "success"
+          },
+          {
+            "id": 50050992084,
+            "state": "success"
+          },
+          {
+            "id": 50050992141,
+            "state": "success"
+          }
+        ],
+        "scope": "Scanner, RGB-D synthétique, WebGL, multijoueur ; fusion f8917022aeab7511187f1a4a81f882c621b6c8ea, publication main non confirmée.",
+        "physical_devices_verified": false
+      }
+    },
+    {
+      "name": "Niko-jarvis",
+      "full_name": "Nikoju1977/Niko-jarvis",
+      "domain": "agents",
+      "priority": "P0",
+      "core_integration": "not_started",
+      "deployment": "not_verified_for_this_batch",
+      "runtime": "not_verified_for_this_batch",
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "ec9a0015c12d9792f75a71fe67edac095a1064c9",
+        "ref": "main",
+        "state": "build_success",
+        "runs": [
+          {
+            "id": 49948251217,
+            "state": "success"
+          }
+        ],
+        "scope": "Compilation APK de test ARM64 ; installation physique non vérifiée.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "niko-music-lab",
@@ -468,7 +602,25 @@
       "core_integration": "not_started",
       "deployment": "not_verified_for_this_batch",
       "runtime": "not_verified_for_this_batch",
-      "visibility": "public"
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "1a781f15eaafc6d9c49e1e60202f94856026930a",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49951997330,
+            "state": "success"
+          },
+          {
+            "id": 49951997257,
+            "state": "success"
+          }
+        ],
+        "scope": "Export WAV PCM et MIDI type 1, six canaux mélodiques distincts.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "Niko-Ultravision",
@@ -514,6 +666,44 @@
         "verification": "http_assets_only",
         "ci": "success",
         "evidence": "Audit HTTP réel 2026-11-22 18:12 UTC : 6/6 ressources HTTP 200 ; service worker v7 servi, API santé répond et signale pythonEngineConnected=false ; CI 3/3 réussie ; appareils réels non testés."
+      },
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "f5d95071eceae8949a6b1bb82803242e2813e9d2",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49952423711,
+            "state": "success"
+          }
+        ],
+        "scope": "Tests Web, cache isolé et compatibilité ; runtime Python distinct de la PWA.",
+        "physical_devices_verified": false
+      }
+    },
+    {
+      "name": "Nikoautomation",
+      "full_name": "Nikoju1977/Nikoautomation",
+      "domain": "agents",
+      "priority": "P0",
+      "core_integration": "not_started",
+      "deployment": "not_verified_for_this_batch",
+      "runtime": "not_verified_for_this_batch",
+      "visibility": "public",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "ebad20e1ce58e4381e1561057ea9bdd9754ce019",
+        "ref": "android-rc78-installable-test",
+        "state": "candidate_ci_success",
+        "runs": [
+          {
+            "id": 49952919072,
+            "state": "success"
+          }
+        ],
+        "scope": "RC78 : compilation et inférence x86_64 réussies sur cette révision ; aucun APK distribué, droits et signature permanente en attente.",
+        "physical_devices_verified": false
       }
     },
     {
@@ -642,7 +832,21 @@
         "evidence": "GitHub Actions 45033560298 success, WAV PCM 44.1kHz/16-bit/stereo de 1355804 octets et signal non nul (2398 échantillons de vérification, pic 16689) dans Chromium local; import JSON avec confirmation; site et SW HTTP 200; appareils non testés"
       },
       "phase_b_status": "committed_partial",
-      "phase_b_scope": "Import de projet avec confirmation ; décodage avant remplacement ; WAV PCM stéréo non silencieux vérifié en Chromium CI. Télécharger/partager sur Android/iPhone encore non vérifiés."
+      "phase_b_scope": "Import de projet avec confirmation ; décodage avant remplacement ; WAV PCM stéréo non silencieux vérifié en Chromium CI. Télécharger/partager sur Android/iPhone encore non vérifiés.",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "9c02c7120db24789ac1e43bde0592262426e4704",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49953311349,
+            "state": "success"
+          }
+        ],
+        "scope": "PCM WAV, restauration et isolation du cache.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "rf-metrolgy-pro",
@@ -730,7 +934,25 @@
       "recovery_document": "SAUVEGARDE_EXPORT.md",
       "phase_b_status": "committed_partial",
       "phase_b_scope": "PWA V28 : navigation hors origine exclue, cache HTML/JS/CSS fiable et erreurs réseau explicites ; anciennes assertions V25 modernisées. Github Pages workflow SUCCESS, validation GitHub Actions complète réussie (Chromium, PCM, WebKit simulé) ; aucun essai physique ni contrôle HTTP distant confirmé. Accès HTTP public à la révision non vérifié depuis ces outils.",
-      "phase_b_document": "SAUVEGARDE_EXPORT.md"
+      "phase_b_document": "SAUVEGARDE_EXPORT.md",
+      "qualification": {
+        "checked_on": "2026-12-17",
+        "commit": "6959a0625303fabb917148aa578bae507b76396b",
+        "ref": "main",
+        "state": "ci_success",
+        "runs": [
+          {
+            "id": 49954796184,
+            "state": "success"
+          },
+          {
+            "id": 49954796242,
+            "state": "success"
+          }
+        ],
+        "scope": "Chromium et WebKit, encodeur MP3 ; GitHub Pages réussi.",
+        "physical_devices_verified": false
+      }
     },
     {
       "name": "Vision-IA",

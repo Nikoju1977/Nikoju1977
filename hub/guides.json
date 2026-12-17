@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-17",
   "guides": [
     {
       "slug": "Acid-groove-by-Niko",
@@ -531,6 +531,22 @@
       "launchUrl": "https://niko-live-commander.vercel.app/"
     },
     {
+      "slug": "Niko-cut-pro",
+      "title": "NIKO CUT PRO",
+      "category": "Cinéma & Vidéo",
+      "description": "Éditeur vidéo Android, compilation debug.",
+      "steps": [
+        "Consulter le README et les résultats GitHub Actions du dépôt.",
+        "Vérifier la disponibilité et la signature d'une APK autorisée avant installation.",
+        "Tester les fonctions sur un appareil compatible sans données sensibles."
+      ],
+      "preparation": "Android compatible ; aucune livraison binaire garantie.",
+      "caution": "APK de test ; export vidéo et installation sur téléphone non certifiés.",
+      "troubleshooting": "Consulter les preuves de compilation et les limitations indiquées dans le dépôt.",
+      "repoUrl": "https://github.com/Nikoju1977/Niko-cut-pro",
+      "launchUrl": null
+    },
+    {
       "slug": "Niko-Earth-Street",
       "title": "NIKO Earth Street",
       "category": "Art & 3D",
@@ -545,6 +561,22 @@
       "troubleshooting": "Consulter le README et les workflows du dépôt ; vérifier les erreurs de console.",
       "repoUrl": "https://github.com/Nikoju1977/Niko-Earth-Street",
       "launchUrl": "https://nikoju1977.github.io/Niko-Earth-Street/"
+    },
+    {
+      "slug": "Niko-jarvis",
+      "title": "NIKO JARVIS",
+      "category": "Intelligence & Agents",
+      "description": "Assistant Android, compilation native de test ARM64.",
+      "steps": [
+        "Consulter le README et les résultats GitHub Actions du dépôt.",
+        "Vérifier la disponibilité et la signature d'une APK autorisée avant installation.",
+        "Tester les fonctions sur un appareil compatible sans données sensibles."
+      ],
+      "preparation": "Android compatible ; aucune livraison binaire garantie.",
+      "caution": "APK de test ; vérifier signature, compatibilité et disponibilité de l'artefact.",
+      "troubleshooting": "Consulter les preuves de compilation et les limitations indiquées dans le dépôt.",
+      "repoUrl": "https://github.com/Nikoju1977/Niko-jarvis",
+      "launchUrl": null
     },
     {
       "slug": "niko-music-lab",
@@ -593,6 +625,22 @@
       "troubleshooting": "En cas de page vide ou d'erreur : rechargez une fois, vérifiez la connexion et les permissions ; sur une PWA déjà installée, fermez-la puis rouvrez-la pour actualiser son cache. Consultez le dépôt GitHub si le problème persiste.",
       "repoUrl": "https://github.com/Nikoju1977/Nikoassist",
       "launchUrl": "https://nikoassist-pwa.vercel.app/"
+    },
+    {
+      "slug": "Nikoautomation",
+      "title": "NIKOautomation RC78",
+      "category": "Intelligence & Agents",
+      "description": "Assistant Android local et moteurs IA embarqués.",
+      "steps": [
+        "Consulter le README et les résultats GitHub Actions du dépôt.",
+        "Vérifier la disponibilité et la signature d'une APK autorisée avant installation.",
+        "Tester les fonctions sur un appareil compatible sans données sensibles."
+      ],
+      "preparation": "Android compatible ; aucune livraison binaire garantie.",
+      "caution": "APK de qualification uniquement : signature permanente, droits et installation physique non validés.",
+      "troubleshooting": "Consulter les preuves de compilation et les limitations indiquées dans le dépôt.",
+      "repoUrl": "https://github.com/Nikoju1977/Nikoautomation",
+      "launchUrl": null
     },
     {
       "slug": "nikogroove",

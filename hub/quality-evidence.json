@@ -1162,6 +1162,27 @@
       "addedOn": "2026-12-02",
       "status": "not_audited_in_campaign",
       "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Nikoautomation",
+      "commit": "edc65411bd4915d2d71d157826c9dbf4409af6cb",
+      "addedOn": "2026-12-17",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Niko-jarvis",
+      "commit": "ec9a0015c12d9792f75a71fe67edac095a1064c9",
+      "addedOn": "2026-12-17",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Niko-cut-pro",
+      "commit": "88f5821fd066d78624f62f7d716aa32d8c2c6fef",
+      "addedOn": "2026-12-17",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
     }
   ]
 }

@@ -450,6 +450,17 @@
     "requirements": "Page HTTP 200 vérifiée le 22/11/2026. Aucune commande réelle de TikTok, OBS, platines Pioneer ou iRig ; aucune synchronisation entre téléphones. Parcours et compatibilité iPhone/Android non testés."
   },
   {
+    "slug": "Niko-cut-pro",
+    "name": "NIKO CUT PRO",
+    "category": "Cinéma & Vidéo",
+    "description": "Éditeur vidéo Android, compilation debug.",
+    "repoUrl": "https://github.com/Nikoju1977/Niko-cut-pro",
+    "demoUrl": null,
+    "featured": false,
+    "status": "source-only",
+    "requirements": "APK de test ; export vidéo et installation sur téléphone non certifiés."
+  },
+  {
     "slug": "Niko-Earth-Street",
     "name": "NIKO Earth Street",
     "category": "Art & 3D",
@@ -459,6 +470,17 @@
     "featured": true,
     "status": "source-only",
     "requirements": "Navigateur WebGL et connexion aux services cartographiques. Disponibilité du déploiement au dernier commit et essais physiques non confirmés. Données USGS non destinées aux alertes."
+  },
+  {
+    "slug": "Niko-jarvis",
+    "name": "NIKO JARVIS",
+    "category": "Intelligence & Agents",
+    "description": "Assistant Android, compilation native de test ARM64.",
+    "repoUrl": "https://github.com/Nikoju1977/Niko-jarvis",
+    "demoUrl": null,
+    "featured": false,
+    "status": "source-only",
+    "requirements": "APK de test ; vérifier signature, compatibilité et disponibilité de l'artefact."
   },
   {
     "slug": "niko-music-lab",
@@ -500,6 +522,17 @@
     },
     "requirements": "La version web fonctionne sans clé pour la météo, Wikipédia, les calculs et les tâches. Le véritable moteur Python multi-agents n'est pas encore raccordé. Dictée selon navigateur et permissions.",
     "pageCheckedOn": "2026-11-04"
+  },
+  {
+    "slug": "Nikoautomation",
+    "name": "NIKOautomation RC78",
+    "category": "Intelligence & Agents",
+    "description": "Assistant Android local et moteurs IA embarqués.",
+    "repoUrl": "https://github.com/Nikoju1977/Nikoautomation",
+    "demoUrl": null,
+    "featured": false,
+    "status": "source-only",
+    "requirements": "APK de qualification uniquement : signature permanente, droits et installation physique non validés."
   },
   {
     "slug": "nikogroove",
