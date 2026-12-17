@@ -31,7 +31,8 @@ const payload={
     phase_b_status:r.phase_b_status||null,phase_b_scope:r.phase_b_scope||null,
     phase_b_document:r.phase_b_document||null,
     preview_deployment:r.preview_deployment||null,
-    production_deployment:r.production_deployment||null
+    production_deployment:r.production_deployment||null,
+    qualification:r.qualification||null
   }))
 };
 const serialized=JSON.stringify(payload).replace(/</g,'\\u003c');
