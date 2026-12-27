@@ -110,11 +110,11 @@ Les liens d'application sont ceux du catalogue ; leur disponibilité et leurs fo
 
 ## 03 / Un écosystème créatif
 
-| **60** | **12** | **6** |
+| **61** | **12** | **6** |
 | :---: | :---: | :---: |
 | Dépôts au catalogue | Catégories éditoriales | Projets signature |
 
-<sub>Inventaire de 60 dépôts publics consulté le 17 décembre 2026 : prototypes, forks, outils et archives. Six dépôts privés sont omis. Les preuves de qualification sont associées à des commits précis et ne certifient pas les appareils physiques.</sub>
+<sub>Inventaire de 61 dépôts publics consulté le 27 décembre 2026 : prototypes, forks, outils et archives. Six dépôts privés sont omis. Les preuves de qualification sont associées à des commits précis et ne certifient pas les appareils physiques.</sub>
 
 | Domaine | Exploration |
 | :--- | :--- |

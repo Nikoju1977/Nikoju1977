@@ -1183,6 +1183,13 @@
       "addedOn": "2026-12-17",
       "status": "not_audited_in_campaign",
       "functionalTests": false
+    },
+    {
+      "repo": "Nikoju1977/Niko-vision-Lab",
+      "commit": "ebe0db63278b55916e21652dd1e2a598e3e23d4c",
+      "addedOn": "2026-12-27",
+      "status": "not_audited_in_campaign",
+      "functionalTests": false
     }
   ]
 }

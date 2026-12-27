@@ -452,7 +452,7 @@
   {
     "slug": "Niko-cut-pro",
     "name": "NIKO CUT PRO",
-    "category": "Cinéma & Vidéo",
+    "category": "Cinéma & Image",
     "description": "Éditeur vidéo Android, compilation debug.",
     "repoUrl": "https://github.com/Nikoju1977/Niko-cut-pro",
     "demoUrl": null,
@@ -777,5 +777,16 @@
     },
     "requirements": "AEGIS est maintenant déployé publiquement sur Vercel ; l'inventaire GitHub dépend des quotas de l'API publique et ne constitue pas un audit de sécurité complet.",
     "pageCheckedOn": "2026-11-04"
+  },
+  {
+    "slug": "Niko-vision-Lab",
+    "name": "NIKO Vision LAB",
+    "category": "Cinéma & Image",
+    "description": "Dépôt initialisé pour une PWA audiovisuelle locale. Import des fichiers applicatifs et tests Android en attente.",
+    "repoUrl": "https://github.com/Nikoju1977/Niko-vision-Lab",
+    "demoUrl": null,
+    "featured": false,
+    "status": "source-only",
+    "requirements": "Aucune version exécutable confirmée sur ce dépôt."
   }
 ]
