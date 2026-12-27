@@ -49,6 +49,14 @@ for(const repo of registry.repositories){
   assert(item,'Hub snapshot includes '+repo.name);
   validateDeployment(repo.preview_deployment,item.preview_deployment,'preview',repo.name);
   validateDeployment(repo.production_deployment,item.production_deployment,'production',repo.name);
+  assert.deepEqual(item.qualification,repo.qualification||null,'Qualification snapshot matches registry '+repo.name);
+  if(repo.qualification){
+    const q=repo.qualification;
+    assert(/^[a-f0-9]{40}$/.test(q.commit)&&/^\d{4}-\d{2}-\d{2}$/.test(q.checked_on),'Dated commit evidence');
+    assert(['ci_success','candidate_ci_success','build_success'].includes(q.state));
+    assert(q.scope&&q.ref&&q.physical_devices_verified===false);
+    assert(q.runs.length>0&&q.runs.every(r=>Number.isSafeInteger(r.id)&&r.id>0&&r.state==='success'));
+  }
 }
 assert(pilotage.includes('var httpVerified='),'Dashboard separates verified HTTP from CI-only READY');
 assert(index.includes('id="atelier"'),'Workspace section');
